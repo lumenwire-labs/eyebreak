@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EyeBreak: eye breaks for Mac that wait for your calls</title>
+<meta name="description" content="A Mac menu bar app for the 20-20-20 rule. Breaks wait while your mic or camera is in use.">
+<meta property="og:title" content="EyeBreak for Mac">
+<meta property="og:description" content="Rest your eyes every 20 minutes. Never in the middle of a call.">
+<meta property="og:image" content="https://lumenwire-labs.github.io/eyebreak/images/break.png">
+<link rel="icon" href="images/icon.png">
+<style>
+  :root { color-scheme: dark; --bg: #0b2027; --panel: #113038; --text: #f1f8f6; --soft: #a9c4c2; --mint: #73dec2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: linear-gradient(#0b2027, #0f3a3c) fixed; color: var(--text);
+         font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 72px 24px 48px; }
+  header { text-align: center; }
+  h1, h2 { font-family: ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.15; text-wrap: balance; }
+  h1 { font-size: clamp(36px, 7vw, 58px); margin: 20px 0 16px; }
+  h2 { font-size: 28px; margin: 72px 0 16px; }
+  p { margin: 0 0 16px; }
+  a { color: var(--mint); }
+  .lead { color: var(--soft); font-size: 21px; max-width: 560px; margin: 0 auto 32px; }
+  .button { display: inline-block; background: var(--mint); color: #0b2027; font-weight: 600; text-decoration: none;
+            padding: 14px 32px; border-radius: 999px; }
+  .button:hover { background: #8fe9d1; }
+  a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .small { color: var(--soft); font-size: 15px; margin-top: 14px; }
+  img { max-width: 100%; height: auto; }
+  .shot { display: block; margin: 48px auto 0; border-radius: 14px; border: 1px solid #ffffff1f; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 72px; }
+  .split h2 { margin-top: 0; }
+  .split img { border-radius: 14px; border: 1px solid #ffffff1f; display: block; }
+  ul, ol { padding-left: 22px; margin: 0; } li { margin-bottom: 10px; }
+  .panel { background: var(--panel); border-radius: 16px; padding: 28px 32px; margin-top: 72px; }
+  .panel h2 { margin-top: 0; }
+  footer { margin-top: 72px; color: var(--soft); font-size: 15px; text-align: center; }
+  @media (max-width: 700px) { .split { grid-template-columns: 1fr; } main { padding-top: 48px; } .panel { padding: 24px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="images/icon.png" width="112" height="112" alt="">
+    <h1>Rest your eyes. Not mid-call.</h1>
+    <p class="lead">EyeBreak sits in your Mac's menu bar and reminds you to look away from the screen. If you're on a call, it waits.</p>
+    <a class="button" href="https://github.com/lumenwire-labs/eyebreak/releases/latest">Download the free beta</a>
+    <p class="small">macOS 13 or later, Apple silicon and Intel</p>
+  </header>
+
+  <img class="shot" src="images/break.png" width="1600" height="1000" alt="The break screen, with a countdown ring and buttons to snooze or skip">
+
+  <section class="split">
+    <div>
+      <h2>Set it once</h2>
+      <ul>
+        <li>A break every 10 to 60 minutes, lasting 20 seconds to 5 minutes.</li>
+        <li>Breaks wait while your mic or camera is in use.</li>
+        <li>Skip, snooze, or pause until tomorrow.</li>
+        <li>Step away for 5 minutes and the timer starts over.</li>
+      </ul>
+    </div>
+    <img src="images/settings.png" width="920" height="1000" alt="EyeBreak settings for break timing, calls, sound and updates">
+  </section>
+
+  <section class="panel" id="install">
+    <h2>Opening it the first time</h2>
+    <p>macOS blocks the beta at first, because it isn't notarized by Apple.</p>
+    <ol>
+      <li>Drag EyeBreak to Applications and open it. macOS shows a warning.</li>
+      <li>Go to <strong>System Settings → Privacy &amp; Security</strong> and scroll down.</li>
+      <li>Click <strong>Open Anyway</strong>, then look for the eye in your menu bar.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Private by design</h2>
+    <p>There's no account and no tracking. EyeBreak asks macOS whether the mic or camera is in use, but never opens them. It goes online only for updates, and you can turn off automatic checks.</p>
+    <h2>Free for now</h2>
+    <p>The beta is free. A later version will probably cost about $4.99 once, with no subscription.</p>
+  </section>
+
+  <footer>Made by Lumenwire Labs · <a href="https://github.com/lumenwire-labs/eyebreak/issues">Report a bug or share an idea</a></footer>
+</main>
+</body>
+</html>
