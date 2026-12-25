@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>EyeBreak</title>
+    <item>
+      <title>EyeBreak 1.0.0</title>
+      <pubDate>Fri, 25 Dec 2026 18:57:31 +0000</pubDate>
+      <sparkle:version>1.0.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+First public beta.
+
+- Full-screen break reminders every 10 to 60 minutes
+- Breaks wait while your mic or camera is in use
+- Snooze, skip, or pause for a while
+- Updates install from inside the app
+]]></description>
+      <enclosure url="https://github.com/lumenwire-labs/eyebreak/releases/download/v1.0.0/EyeBreak.dmg"
+                 length="1699996" type="application/octet-stream"
+                 sparkle:edSignature="9l7c+Y4F6hl9zuwlOxc7X5kea0yoOea3LlCTkcvOysU5iZ8SEoGiK758MA9tJl0dXbLevQ4ESE9psGvpGyb9CA=="/>
+    </item>
+  </channel>
+</rss>
